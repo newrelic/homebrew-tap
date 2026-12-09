@@ -3,15 +3,15 @@
 # file here: the next release overwrites it. Only the version and the two
 # darwin checksums change from release to release.
 cask "groundtruth" do
-  version "0.5.0"
+  version "0.6.0"
 
   on_arm do
-    sha256 "1216745bdc3057ac3d06d8b536f505ea868a51ed55999620a44c2529cf255fd1"
+    sha256 "8b37937c1c239e17a6d68b68aab53d89ef29c8a34341fa4cfdd17f940978d1ed"
 
     url "https://github.com/newrelic/ground-truth-cli-releases/releases/download/v#{version}/ground-truth-cli_#{version}_darwin_arm64.tar.gz"
   end
   on_intel do
-    sha256 "24bceac49b36c105f3c6ab6a7683dd5ea0311f3205994878d2a46ade236d0204"
+    sha256 "7e2cf41287599d73ab7b39d2bfc79cbc38c0265ac1620220cafd0d0e620544c3"
 
     url "https://github.com/newrelic/ground-truth-cli-releases/releases/download/v#{version}/ground-truth-cli_#{version}_darwin_amd64.tar.gz"
   end
